@@ -1,0 +1,13 @@
+{
+  "name": "fynq-mesh-queen",
+  "version": "1.0.0",
+  "description": "Central Orchestrator for fynq.Mesh",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0",
+    "uuid": "^9.0.1"
+  }
+}
